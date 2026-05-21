@@ -1,55 +1,62 @@
 <html>
-    <header><h1>My Hobbies & Interests</h1></header>
+    <head>
+        <header><h1>My Hobbies & Interests</h1></header>
 
-        <nav>
-            <h3>
             <nav>
-            <a href="index.html">Home</a> |
-            <a href="hobbies.html">Hobbies</a> |
-            <a href="https://www.facebook.com/sidney.tigas?" target="_blank">Facebook</a>
-            </h3>
-        </nav>
+                <h3>
+                <a href="index.html">Home</a> |
+                <a href="hobbies.html">Hobbies</a> |
+                <a href="https://www.facebook.com/sidney.tigas?" target="_blank">Facebook</a>
+                </h3>
+            </nav>
+
+        <link rel="stylesheet" type="text/css" href="style.css">
+    </head>
 
     <body>
-        <section>
-            <hr>
-            <h2>Hobbies:</h2> 
-                <ul>
-                <li>Cooking & Baking</li>
-                <li>Gaming</li>
-                <li>Arts (Digital & Nail)</li>
-                <li>Reading</li>
-                </ul>
-        </section>
+        <hr>
+            <div class="hobby-interest">
+                <section class="hobbies">
+                    <h2 class="hobbies-header">Hobbies:</h2> 
+                        <ul>
+                        <li>Cooking & Baking</li>
+                        <li>Gaming</li>
+                        <li>Arts (Digital & Nail)</li>
+                        <li>Reading</li>
+                        </ul>
+                </section>
 
-        <aside>
-            <hr>
-            <h2>Ineterests:</h2> 
-                <ul>
-                <li>Horror Movies</li>
-                <li>Eating Good Food</li>
-                <li>Traveling</li>
-                </ul>
-        </aside>
+                <aside class="interests">
+                    <h2 class="hobbies-header">Interests:</h2> 
+                        <ul>
+                        <li>Horror Movies</li>
+                        <li>Eating Good Food</li>
+                        <li>Traveling</li>
+                        </ul>
+                </aside>
+            </div>
+        <hr>
 
-        <section>
-            <h2>My Favorite Game, The Last of Us II:</h2>
-                <video width="400" controls>
-                    <source src="tlou_trailer.mp4" type="video/mp4">
-                </video>
-        </section>
+        <div class="favorites">
+            <section>
+                <h2 class="favorite-text">My Favorite Game, The Last of Us II:</h2>
+                    <video width="400" controls class="game-video">
+                        <source src="tlou_trailer.mp4" type="video/mp4">
+                    </video>
+            </section>
 
-        <section>
-            <h2>My Favorite Album, Nectar:</h2> <h3>(Daylight, by Joji)</h3>
-            <audio controls>
-                <source src="mr_hollywood.mp3" type="audio/mpeg">
-            </audio>
-        </section>
+            <section>
+                <h2 class="favorite-text"> My Favorite Album, Nectar:</h2> <h3 class="song-text">(Daylight, by Joji)</h3>
+                <audio controls>
+                    <source src="mr_hollywood.mp3" type="audio/mpeg">
+                </audio>
+            </section>
 
-        <section>
-            <h2>My Favorite Color, Baby Pink (#feb4df):</h2>
-                <input type="color" id="favcolor" value="#feb4df">
-        </section>
+            <section>
+                <h2 class="favorite-text">My Favorite Color, Baby Pink (#feb4df):</h2>
+                    <input type="color" id="favcolor" value="#feb4df" class="color">
+            </section>
+        </div>
     </body>
 
     <footer>
